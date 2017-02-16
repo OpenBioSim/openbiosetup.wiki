@@ -51,25 +51,33 @@ Counterions and solvent
 
 
 Discussion @ Chodera Lab  16/2/2017
-Participants:
-------------
+---
+Participants:  
 * J. Chodera
 * T. Mey
 * Chodera Lab members
 
+Priorities over dependencies:
+1. Open source software
+2. Academic licence software
+3. Proprietary software
+
 Workflow
 --------
-* Decide on source structure Data
-Input: Sequence(s) / biological units /ligands assay conditions 
-   - Important factors: Resolution, missing loops, bound ligands, sequence identity, conformation/diversity, structural bio techniques
-Solution: construct explorer: uniprod + domains + splice mutants+ more domain knowledge
-e.g. python dictionary: {'PTMS 3 letter code': 1 protein, 'c1cccccc1' 1 ligand, 'nacl': 20 mM, 'Tris': 20 MM, 'pH' : 8.0}
-Information that is also needed would be Ligand expd tlc, Prot/tautomers, new chemistry
-This can be generated automatically and could take the format of a topology-like object , or nested lists
-Do you want to have override hints?
-Make it interactive for decisions? Afterwards? Have different levels of entry. 
+* Decide on source structure Data  
+Input: Sequence(s) / biological units /ligands assay conditions   
+   - Important factors: Resolution, missing loops, bound ligands, sequence identity, conformation/diversity, structural bio techniques  
+   - Solution idea : construct explorer: uniprod + domains + splice mutants+ more domain knowledge
+e.g. python dictionary: {'PTMS 3 letter code': 1 protein, 'c1cccccc1' 1 ligand, 'nacl': 20 mM, 'Tris': 20 MM, 'pH' : 8.0} 
+ 
+Additional information needed would be e.g. Ligand expd tlc, Prot/tautomers or any new chemistry  
 
-Encoded best practices, e.g. XML 1.37.4 with an underlying clean API
+Input should be generated automatically and could take the format of a topology-like object , or nested lists. 
+
+*Building blocks:
+   - Clean API
+   - Best practices, i.e. fully automated pipeline, e.g. using XML style input. 
+   - Questions: Should decisions based on best practices be potenitally allow for interactive intervention? Can a default choice be modified after running though automated setup. What kind of warning, override hints should be allowed? Modularity of different entry levels along the work flow should be allowed.    
 
 
 Tools we have
@@ -82,14 +90,14 @@ Tools we need
 
 Ideas
 -----
-Logging issues
-Ovverides/suggestions from users
+* Logging issues   
+* Overrides/suggestions from users  
 
-Stuff that is out there we don't know how it Fits in
-H++
-SIMULAID
-WHATIF
-REDUCE
-CHARMM-GUI
-PROPKA
-MCCE2
+Stuff that is out there we don't know how could fit in:
+---
+H++ (http://biophysics.cs.vt.edu)  
+SIMULAID (http://inka.mssm.edu/~mezei/simulaid/)  
+WHATIF (http://swift.cmbi.ru.nl/whatif/)    
+CHARMM-GUI (http://www.charmm-gui.org)  
+PROPKA (https://github.com/jensengroup/propka-3.1)  
+MCCE2 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2735604/)  
