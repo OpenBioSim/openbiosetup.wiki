@@ -48,3 +48,48 @@ Counterions and solvent
 # Challenges not yet addressed:
 * Membrane proteins
 * Proteins at surfaces/interfaces
+
+
+Discussion @ Chodera Lab  16/2/2017
+Participants:
+------------
+* J. Chodera
+* T. Mey
+* Chodera Lab members
+
+Workflow
+--------
+* Decide on source structure Data
+Input: Sequence(s) / biological units /ligands assay conditions 
+   - Important factors: Resolution, missing loops, bound ligands, sequence identity, conformation/diversity, structural bio techniques
+Solution: construct explorer: uniprod + domains + splice mutants+ more domain knowledge
+e.g. python dictionary: {'PTMS 3 letter code': 1 protein, 'c1cccccc1' 1 ligand, 'nacl': 20 mM, 'Tris': 20 MM, 'pH' : 8.0}
+Information that is also needed would be Ligand expd tlc, Prot/tautomers, new chemistry
+This can be generated automatically and could take the format of a topology-like object , or nested lists
+Do you want to have override hints?
+Make it interactive for decisions? Afterwards? Have different levels of entry. 
+
+Encoded best practices, e.g. XML 1.37.4 with an underlying clean API
+
+
+Tools we have
+-------------
+
+
+Tools we need
+-------------
+
+
+Ideas
+-----
+Logging issues
+Ovverides/suggestions from users
+
+Stuff that is out there we don't know how it Fits in
+H++
+SIMULAID
+WHATIF
+REDUCE
+CHARMM-GUI
+PROPKA
+MCCE2
